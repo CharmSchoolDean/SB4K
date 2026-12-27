@@ -1,6 +1,7 @@
 file_name,emoji_left,emoji_mid,emoji_right,display_name,rating,category,vibe_check,8ball,judgement,judgement_only,is_winner,core_words,file_name,tarot
 hee-hee-michael-jackson.mp3, 🕺🏾, 🕺🏾,🎤,Hee Hee!,G,MEMES + QUOTES,G,,,,FALSE,"michael, jackson, hee, he, he he",hee-hee-michael-jackson.mp3,-
 indian.mp3, 🪕, 🪕,👳🏾‍♂️,Beware The Boys!,PG,SONGS + MUSiC,N,,,,FALSE,"Indian, Song, beware, of, the, boys",indian.mp3,-
+shock-surprise.mp3,⚠️,‼️,❗,!!!!!!!!,G,SFX,N,,,,FALSE,,shock-surprise.mp3,-
 metal-gear-nani.mp3,⁉️,⁉️,😲,Nani!,PG,MEMES + QUOTES,N,,,,FALSE,"metal gear solid, nani, metal, gear, solid",metal-gear-nani.mp3,-
 yeah-yeah-i-think-so.mp3,📸,⌚,📱,I THINK SO,PG,8-BALL ANSWERS,G,Y,,,FALSE,,yeah-yeah-i-think-so.mp3,X
 im-gonna-have-to-say-next.mp3,⏩,⏭️,⏭️,Next!,PG,MEMES + QUOTES,B,,,,FALSE,"mtv, next, have, to, say",im-gonna-have-to-say-next.mp3,-
@@ -48,7 +49,7 @@ yes-bison.mp3,☄️,✌️,✌️,Yes! Yes!,PG,8-BALL ANSWERS,G,Y,,,FALSE,,yes-
 yes-jojo.mp3,🍀,✏️,🍒,Yes Yes Yes,PG,8-BALL ANSWERS,G,Y,,,FALSE,,yes-jojo.mp3,X
 wow-man.mp3,✨,✨,🌈,WoW!,G,REACTiONS,G,,X,,FALSE,,wow-man.mp3,-
 ah-chills-literal-chills.mp3,🧔🏼,❄️,👋,AH CHILLS,G,MEMES + QUOTES,G,,,,FALSE,"girl, you, know, it’s, true, milli, vanilli",hello-there.mp3,-
-fail-wrong.mp3,❌,❌,🙅🏻‍♀️,Wrongo!,G,SFX,B,,,,FALSE,"buzzer, wrong, incorrect, bzzz",fail-wrong.mp3,-
+wrong-answer-buzzer-incorrect.mp3,🚫,❌,☹️,Wrong!,PG,SFX,B,,,,FALSE,,wrong-answer-buzzer-incorrect.mp3,-
 not-going-to-happen.mp3,🙅🏻‍♀️,❎,🙅🏻‍♂️,Not Gonna Happen,G,8-BALL ANSWERS,B,N,,,FALSE,"jet, set, radio, spray, effect, 8",not-going-to-happen.mp3,X
 eurah-saja-boys-kpop.mp3,❤️‍🔥,❤️‍🔥,🍿,Eurah!,G,SFX,G,,,,FALSE,"saja boys, saja, eurah, kpop, demon, hunters",eurah-saja-boys-kpop.mp3,-
 emotional-damage.mp3,🥹,❤️‍🩹,❤️‍🩹,Emotional Damage!?,PG,MEMES + QUOTES,B,,,,FALSE,"steven, he, emotional, damage, stephen",emotional-damage.mp3,-
@@ -99,13 +100,13 @@ nononono.mp3,🙂‍↔️,🍇,🚧,NO NO NO NO,G,8-BALL ANSWERS,B,N,,,FALSE,,n
 banana-minions.mp3,🍌,🍌,🛕,BANANA!,G,MEMES + QUOTES,N,,,,FALSE,,banana-minions.mp3,-
 all-i-do-is-win.mp3,🍒,🍒,🍒,ALL I DO IS WIN,PG,SONGS + MUSiC,G,,,,TRUE,"Dj Khaled, all I do is win, t-pain, tpain",all-i-do-is-win.mp3,-
 broforce-area-liberated.mp3,🍒,🍒,🍒,BRO FREEDOM,G,SONGS + MUSiC,G,,,,TRUE,"bro force, area liberated, guitar, broforce",broforce-area-liberated.mp3,-
-key-item-get-zelda.mp3,🍒,🍒,🍒,GET WIN!,G,SFX,G,,,,TRUE,,key-item-get-zelda.mp3,-
 girl-dinner.mp3,🍒,🍒,🍒,GIRL DINNER WINNER,G,MEMES + QUOTES,G,,,,TRUE,,girl-dinner.mp3,-
 happy-birthday-8-bit.mp3,🍒,🍒,🍒,HAPPY BIRTHDAY,G,SONGS + MUSiC,G,,,,TRUE,"happy, birthday",happy-birthday-8-bit.mp3,-
 heaven.mp3,🍒,🍒,🍒,HEAVENLY,G,SFX,G,,,,TRUE,,heaven.mp3,-
-supa-hot-fire-hype.mp3,🍒,🍒,🍒,HYPE!,PG,REACTiONS,G,,,,TRUE,,supa-hot-fire-hype.mp3,-
-rick-rolled.mp3,🍒,🍒,🍒,RICK ROLLED,G,SONGS + MUSiC,G,,,,TRUE,,rick-rolled.mp3,-
+key-item-get-zelda.mp3,🍒,🍒,🍒,GET WIN!,G,SFX,G,,,,TRUE,,key-item-get-zelda.mp3,-
 ooh-thats-a-bingo.mp3,🍒,🍒,🍒,THAT'S A BINGO,PG,MEMES + QUOTES,G,,,,TRUE,,ooh-thats-a-bingo.mp3,-
+rick-rolled.mp3,🍒,🍒,🍒,RICK ROLLED,G,SONGS + MUSiC,G,,,,TRUE,,rick-rolled.mp3,-
+supa-hot-fire-hype.mp3,🍒,🍒,🍒,HYPE!,PG,REACTiONS,G,,,,TRUE,,supa-hot-fire-hype.mp3,-
 yeah-boiiiiiiiiii-dance.mp3,🍒,🍒,🍒,YEA BOI,PG,SONGS + MUSiC,G,,,,TRUE,,yeah-boiiiiiiiiii-dance.mp3,-
 yeah-usher.mp3,🍒,🍒,🍒,YEAH!!,PG,SONGS + MUSiC,G,,,,TRUE,,yeah-usher.mp3,-
 awesome.mp3,🦈,🍓,🎰,Awesome!,G,REACTiONS,G,,X,,FALSE,,awesome.mp3,-
@@ -159,7 +160,7 @@ oh-mafioso.mp3,🎩,🎩,😮,OHHHH!,PG,REACTiONS,N,,,,FALSE,,oh-mafioso.mp3,-
 oof-ahh.mp3,🎪,🎪,🐃,OOF! AHH!,PG,SFX,N,,,,FALSE,,oof-ahh.mp3,-
 ill-pass.mp3,🎫,🎫,🛺,PASS!,G,REACTiONS,B,,X,X,FALSE,,ill-pass.mp3,X
 netflix.mp3,🎬,🎬,🍿,… and Chill,G,SFX,N,,,,FALSE,,netflix.mp3,-
-yes-yes-yes-yes-no-no-no-no.mp3,😈,🎬,🥸,Wait For It …,PG,REACTiONS,N,M,,,FALSE,,yes-yes-yes-yes-no-no-no-no.mp3,-
+yes-yes-yes-yes-no-no-no-no.mp3,😈,🗞️,🥸,Wait For It …,PG,REACTiONS,N,M,,,FALSE,,yes-yes-yes-yes-no-no-no-no.mp3,-
 memed.mp3,🎭,🎭,🤓,OHiO,PG,SONGS + MUSiC,N,,,,FALSE,,memed.mp3,-
 gameboy.mp3,🎮,🎮,👬🏼,Game Boy,PG,SONGS + MUSiC,N,,,,FALSE,,gameboy.mp3,-
 jackpot-winner-grandprize.mp3,🎰,🎰,🎰,JACKPOT WiNNER!,G,SFX,G,,,,TRUE,"jackpot, winner, win, slot machine, casino, prize, money, cashout, ding, jackpotwinner",jackpot-winner-grandprize.mp3,-
@@ -282,6 +283,7 @@ sophie.mp3,👩🏻‍🦰,👩🏻‍🦰,💋,Sophie,PG,MEMES + QUOTES,N,,,,FA
 ya-mama.mp3,👩🏾,👩🏻‍🦳,👩🏻‍🦳,Ya Mama,PG,MEMES + QUOTES,B,,,,FALSE,,ya-mama.mp3,-
 feeling-of-shame.mp3,🫠,👩🏼‍🎤,😭,Shame!,PG,MEMES + QUOTES,B,,,,FALSE,"joe, rogan, the, feeling, of, shame",feeling-of-shame.mp3,-
 i-dont-care.mp3,🤷🏻‍♀️,👩🏼‍💻,🥱,I Don't Care,PG,REACTiONS,B,,,,FALSE,,i-dont-care.mp3,-
+oh-yeah-for-sure.mp3,💎,👩🏼‍🔬,💎,O YAH 4 SURE,PG,8-BALL ANSWERS,G,Y,,,FALSE,,oh-yeah-for-sure.mp3,X
 nice-lucia.mp3,👩🏽‍🍳,👩🏽‍🍳,🧚🏽,NICE,PG,REACTiONS,G,,X,,FALSE,,nice-lucia.mp3,-
 how-how-i-dont-know.mp3,💐,👩🏾‍🏫,🙉,HOW? HOW!?,G,MEMES + QUOTES,N,,,,FALSE,,how-how-i-dont-know.mp3,-
 the-police-they-are-after-me.mp3,👮🏻‍♂️,👮🏻‍♂️,👨🏿‍🦲,THE POLICE!,PG,MEMES + QUOTES,N,,,,FALSE,,the-police-they-are-after-me.mp3,-
@@ -292,7 +294,6 @@ wow-owen-wilson.mp3,🎠,👱🏻‍♂️,👱🏻‍♂️,WOW…,G,REACTiONS,
 dont-get-too-crazy-old-geezer.mp3,👨🏼‍🦳,👴🏻,🗯️,OLD GEEZER,PG,MEMES + QUOTES,B,,,,FALSE,,dont-get-too-crazy-old-geezer.mp3,-
 babushka.mp3,👵🏻,👵🏻,🪆,Babushka,G,MEMES + QUOTES,N,,,,FALSE,"grandma, babushka, russian",babushka.mp3,-
 release-the-baby.mp3,👶🏻,👶🏻,📢,Release The Baby,PG,MEMES + QUOTES,N,,,,FALSE,,release-the-baby.mp3,-
-woman-scream-2.mp3,👸🏻,👸🏻,👸🏽,AAAAAAA!,PG,SFX,B,,,,FALSE,,woman-scream-2.mp3,-
 yas-yas-queen.mp3,👸🏽,👸🏽,🩰,Yasss Queen!,PG,REACTiONS,G,Y,,,FALSE,,yas-yas-queen.mp3,-
 evil-laugh-master-hand.mp3,😈,👹,👹,MWA HA HA,PG,SFX,B,,,,FALSE,,evil-laugh-master-hand.mp3,-
 fahhh.mp3,💢,👺,👿,Fahhhh!,PG,MEMES + QUOTES,N,,,,FALSE,"fah, fahhh, fah 3",fahhh.mp3,-
@@ -308,15 +309,15 @@ fahhh-big-boom.mp3,🍟,💅🏿,💥,FAHHH!,PG,REACTiONS,N,,,,FALSE,"fah, fahhh
 yas-queen-slay.mp3,🍀,💇🏻‍♀️,🎆,Yas Queen,PG,8-BALL ANSWERS,G,Y,,,FALSE,,yas-queen-slay.mp3,X
 i-guess-well-never-know.mp3,💌,💌,💌,I GUESS,PG,8-BALL ANSWERS,N,M,,,FALSE,,i-guess-well-never-know.mp3,X
 sonic-ring-loss.mp3,💍,💍,😵,NO RINGS!,G,SFX,N,,,,FALSE,,sonic-ring-loss.mp3,-
+crowd-applause-cheer-audience-clap.mp3,💎,💎,💎,YOU WINNER!,G,SFX,G,,,,TRUE,"adelle, big crowd, cheer, audience clap, clapping, applause",crowd-applause-cheer-audience-clap.mp3,-
+dance-moves.mp3,💎,💎,💎,WINNER DANCE!,G,SONGS + MUSiC,G,,,,TRUE,,dance-moves.mp3,-
+dora-we-did-it-song.mp3,💎,💎,💎,WE DID IT! YAY!,G,SONGS + MUSiC,G,,,,TRUE,"dora, explorer, we did it",dora-we-did-it-song.mp3,-
 epic-sax-guy.mp3,💎,💎,💎,EPIC SAX WIN!,G,SONGS + MUSiC,G,,,,TRUE,"epic, sax, guy, saxophone",epic-sax-guy.mp3,-
-ode-to-joy.mp3,💎,💎,💎,GLORIOUS WIN,G,SONGS + MUSiC,G,,,,TRUE,,ode-to-joy.mp3,-
 mario-star-invinciblility.mp3,💎,💎,💎,HEY! YOU WON!,G,SONGS + MUSiC,G,,,,TRUE,,mario-star-invinciblility.mp3,-
 nothing-beats-a-jet-2-holiday.mp3,💎,💎,💎,Jet 2 Holiday!,PG,MEMES + QUOTES,G,,,,TRUE,,nothing-beats-a-jet-2-holiday.mp3,-
+ode-to-joy.mp3,💎,💎,💎,GLORIOUS WIN,G,SONGS + MUSiC,G,,,,TRUE,,ode-to-joy.mp3,-
 style-points-jet-set-radio.mp3,💎,💎,💎,STYLE POINTS!,G,SFX,G,,,,TRUE,"jet, set, radio, spray, effect, 7",style-points-jet-set-radio.mp3,-
 victory-tune-cuphead.mp3,💎,💎,💎,VICTORY WINNER,G,SONGS + MUSiC,G,,,,TRUE,,victory-tune-cuphead.mp3,-
-dora-we-did-it-song.mp3,💎,💎,💎,WE DID IT! YAY!,G,SONGS + MUSiC,G,,,,TRUE,"dora, explorer, we did it",dora-we-did-it-song.mp3,-
-dance-moves.mp3,💎,💎,💎,WINNER DANCE!,G,SONGS + MUSiC,G,,,,TRUE,,dance-moves.mp3,-
-crowd-applause-cheer-audience-clap.mp3,💎,💎,💎,YOU WINNER!,G,SFX,G,,,,TRUE,"adelle, big crowd, cheer, audience clap, clapping, applause",crowd-applause-cheer-audience-clap.mp3,-
 hey-that-s-a-pretty-good.mp3,💐,💐,👌,That’sa Pretty Good!,G,REACTiONS,G,,X,,FALSE,,hey-that-s-a-pretty-good.mp3,-
 they-ask-you.mp3,💔,💔,😔,They Ask You…,PG,MEMES + QUOTES,B,,,,FALSE,,they-ask-you.mp3,-
 awww-audience-sitcom.mp3,💕,💕,🫶,Awwwww,G,REACTiONS,N,,,,FALSE,"sitcom, romantic, cute, aww, audience, tv show",awww-audience-sitcom.mp3,-
@@ -336,10 +337,10 @@ perfect-street-fighter.mp3,💯,💯,✅,Perfect!,G,MEMES + QUOTES,G,,X,,FALSE,,
 cash-register.mp3,💰,💰,💶,CASH MONEY,G,SFX,G,,,,FALSE,,cash-register.mp3,-
 money-mr-krabs.mp3,💸,💲,💰,Money!,PG,MEMES + QUOTES,G,,,,FALSE,,money-mr-krabs.mp3,-
 social-credit-boom.mp3,💳,💳,💥,SOCIAL CREDIT BOOM!,G,SFX,N,,,,FALSE,,social-credit-boom.mp3,-
-money-money-moneyprize.mp3,💵,💵,💵,BIG MONEYS,PG,SONGS + MUSiC,G,,,,TRUE,"here, comes, the, money",money-money-moneyprize.mp3,-
 and-his-name-is-john-cena.mp3,💵,💵,💵,John Cena MONEYS!,PG,MEMES + QUOTES,G,,,,TRUE,"John, cena, announcer",and-his-name-is-john-cena.mp3,-
-money-money-money-moneyprize.mp3,💵,💵,💵,"Money, Money, Money",G,SONGS + MUSiC,G,,,,TRUE,"money, song",money-money-money-moneyprize.mp3,-
 money-bts-moneyprize.mp3,💵,💵,💵,The Moneys!,PG,SONGS + MUSiC,G,,,,TRUE,"bts, money, moneys, blood, sweat, tears",money-bts-moneyprize.mp3,-
+money-money-money-moneyprize.mp3,💵,💵,💵,"Money, Money, Money",G,SONGS + MUSiC,G,,,,TRUE,"money, song",money-money-money-moneyprize.mp3,-
+money-money-moneyprize.mp3,💵,💵,💵,BIG MONEYS,PG,SONGS + MUSiC,G,,,,TRUE,"here, comes, the, money",money-money-moneyprize.mp3,-
 price-is-right-winner.mp3,💵,💵,💵,WINNER! WINNER!,G,SONGS + MUSiC,G,,,,TRUE,,price-is-right-winner.mp3,-
 we-can-talk-about-money.mp3,💶,💶,💳,Talk About Money,PG,MEMES + QUOTES,N,,,,FALSE,,we-can-talk-about-money.mp3,-
 you-are-not-getting-money-back.mp3,🛍️,💷,🛍️,NO MONEY BACK,PG,MEMES + QUOTES,B,,,,FALSE,,you-are-not-getting-money-back.mp3,-
@@ -355,6 +356,8 @@ spongebob-fail.mp3,📉,📉,🤦🏻‍♀️,Fail,PG,SFX,B,,,,FALSE,,spongebob
 oh-yeah-thats-what-im-talking-about.mp3,📋,📋,😶‍🌫️,TALKIN ABOUT,PG,MEMES + QUOTES,G,,X,X,FALSE,,oh-yeah-thats-what-im-talking-about.mp3,X
 i-can-do-better-than-that.mp3,📌,📌,⚔️,Better Than That!,PG,REACTiONS,N,,X,X,FALSE,,i-can-do-better-than-that.mp3,X
 toad-crash-aaaah.mp3,📑,📑,🤡,AAAA! AWO WO WO!,G,SFX,B,,,,FALSE,,toad-crash-aaaah.mp3,-
+mission-failed.mp3,‼️,📓,🫡,Mission Failed!,PG,MEMES + QUOTES,B,,,,FALSE,,mission-failed.mp3,-
+failure-smash.mp3,🧟‍♂️,📕,😑,Failure.,PG,REACTiONS,B,,,,FALSE,,failure-smash.mp3,-
 impressive.mp3,📖,📖,😈,Impressive!,G,REACTiONS,G,,X,X,FALSE,,impressive.mp3,X
 i-aint-reading-all-that.mp3,📚,📚,🙅🏽‍♂️,I Ain’t Readin’,PG,MEMES + QUOTES,B,,,,FALSE,"i, aint, reading, all, that , will, smith, All That",i-aint-reading-all-that.mp3,-
 quest-completed.mp3,📜,📜,🎯,QUEST COMPLETED,PG,SFX,G,,,,FALSE,,"witcher, ",
@@ -424,7 +427,6 @@ oof-mario.mp3,🤘🏽,🤘🏽,😵,Ooff,G,SFX,B,,,,FALSE,,oof-mario.mp3,-
 and-you-expect-me-to-believe-you.mp3,🤞,🤞,🪬,U EXPECT ME?,PG,MEMES + QUOTES,B,,,,FALSE,,and-you-expect-me-to-believe-you.mp3,-
 u-see-that-ay.mp3,🤠,🤠,📱,U SEE THAT,PG,MEMES + QUOTES,N,,,,FALSE,,u-see-that-ay.mp3,-
 hello-bozo.mp3,🤡,🤡,👳🏻‍♂️,Hello Bozo,G,MEMES + QUOTES,N,,,,FALSE,,hello-bozo.mp3,-
-disgusting-british-lady.mp3,🤢,🤢,🤮,DISGUSTING!,PG,MEMES + QUOTES,B,,,,FALSE,,disgusting-british-lady.mp3,-
 ewww-kids.mp3,🥴,🤢,🤢,EWWWW!,G,REACTiONS,B,,,,FALSE,"kids, eww, disgust, gross",ewww-kids.mp3,-
 tidus-ha-ha-ha.mp3,🤣,🤣,🐵,Ha Ha Ha,G,REACTiONS,N,,,,FALSE,,tidus-ha-ha-ha.mp3,-
 liar.mp3,🤥,🤥,🎭,Liar!,PG,MEMES + QUOTES,B,,,,FALSE,"liar, luke, skywalker",liar.mp3,-
@@ -499,12 +501,14 @@ swiper.mp3,🦊,🦊,🎒,Swiper No Swiping!,G,MEMES + QUOTES,N,,,,FALSE,,swiper
 yes-bluey.mp3,👋,🦋,🎈,ŸËŠ,G,8-BALL ANSWERS,G,Y,,,FALSE,,yes-bluey.mp3,X
 ah-embarrassing.mp3,🦌,🦌,🐍,EM BAR RAS SING,PG,REACTiONS,B,,X,,FALSE,,ah-embarrassing.mp3,-
 you-madman.mp3,🦍,🦍,☠️,You Madman!,PG,MEMES + QUOTES,B,,,,FALSE,,you-madman.mp3,-
+wait-what.mp3,🛡️,🦑,😮,"Wait, what!",PG,MEMES + QUOTES,N,,,,FALSE,,wait-what.mp3,-
 of-course-really-no.mp3,🧌,🦒,🫏,OF COURSE?,PG,8-BALL ANSWERS,N,N,,,FALSE,,of-course-really-no.mp3,X
 not-gonna-happen-buddy.mp3,🏂,🦓,🏂,Not Gonna Happen Buddy!,G,8-BALL ANSWERS,B,N,,,FALSE,,not-gonna-happen-buddy.mp3,X
 oh-my-gosh-what-is-that.mp3,🦉,🦔,🪅,What Is That?,G,REACTiONS,B,,,,FALSE,,oh-my-gosh-what-is-that.mp3,-
 pokemon.mp3,🍒,🦕,🐦‍🔥,POKEMON!,G,SONGS + MUSiC,G,,,,FALSE,,pokemon.mp3,-
 dinosaurs.mp3,🦖,🦖,🦕,DiNOSAURS!,PG,MEMES + QUOTES,N,,,,FALSE,,dinosaurs.mp3,-
 awkward-crickets.mp3,🦗,🦗,🤐,::Crickets::,G,SFX,N,,,,FALSE,"Silence, awkward, outside, Awkward Crickets",awkward-crickets.mp3,-
+shocked-crowd-gasp-audience.mp3,😱,🦙,🧤,Gasp!,G,REACTiONS,N,,,,FALSE,,shocked-crowd-gasp-audience.mp3,-
 its-amazing-so-amazing.mp3,🐻,🦚,🔥,It's AMAZING,PG,SONGS + MUSiC,G,,X,,FALSE,,its-amazing-so-amazing.mp3,-
 iyaaaaa.mp3,🍞,🦢,❤️‍🔥,Iyaaaaa!,PG,MEMES + QUOTES,N,,,,FALSE,,iyaaaaa.mp3,-
 dun-dun-dunnnnn.mp3,😱,🦣,👀,DunDunDUN,G,SFX,N,,,,FALSE,"suspense, dun, suspenseful",dun-dun-dunnnnn.mp3,-
@@ -549,7 +553,6 @@ i-see-it-happening.mp3,🧙🏽‍♂️,🧜🏿‍♀️,🧜🏿‍♀️,I s
 zelda-puzzle.mp3,🧝🏻‍♀️,🧝🏻‍♀️,🧩,MYSTERIO!,G,SFX,N,,,,FALSE,,zelda-puzzle.mp3,-
 meh-i-ve-seen-better.mp3,🏂,🧞,🏅,SEEN BETTER,PG,REACTiONS,B,,X,X,FALSE,,meh-i-ve-seen-better.mp3,X
 creeper-aww-man.mp3,🧟,🧟,💥,Creeper!,PG,SONGS + MUSiC,N,,,,FALSE,,creeper-aww-man.mp3,-
-failure-smash.mp3,🧟‍♂️,📕,😑,Failure.,PG,REACTiONS,B,,,,FALSE,,failure-smash.mp3,-
 ok-but-why-tho.mp3,👺,🧠,💋,But Why Tho?,PG,REACTiONS,N,,,,FALSE,,ok-but-why-tho.mp3,-
 stop-the-cap.mp3,🧢,🧢,⛔️,Stop The Cap,PG,MEMES + QUOTES,B,,,,FALSE,,stop-the-cap.mp3,-
 congratulations-you-played-yourself.mp3,🤡,🧣,⛔,Played YRSLF,PG,MEMES + QUOTES,B,,,,FALSE,"you played yourself, congratulations",congratulations-you-played-yourself.mp3,-
@@ -579,7 +582,6 @@ undertaker-bell.mp3,🪦,🪦,🔔,R.I.P.,PG,SFX,N,,,,FALSE,,undertaker-bell.mp3
 okay-that-was-actually-kinda-cool.mp3,🎪,🪩,🍆,KINDA COOL,PG,REACTiONS,G,,X,X,FALSE,,okay-that-was-actually-kinda-cool.mp3,X
 absolutely-you-got-it-boss.mp3,🦩,🪪,🦩,YOU GOT IT BOSS,PG,8-BALL ANSWERS,G,Y,,,FALSE,,absolutely-you-got-it-boss.mp3,X
 are-you-okay-man.mp3,🪬,🪬,🥩,R U OK MAN?,PG,REACTiONS,N,,,,FALSE,,are-you-okay-man.mp3,-
-wait-what.mp3,🛡️,🪭,😮,"Wait, what!",PG,MEMES + QUOTES,N,,,,FALSE,,wait-what.mp3,-
 yooooo.mp3,🪭,🪭,🌸,Yooooo,G,SFX,N,,,,FALSE,,yooooo.mp3,-
 woo.mp3,🎉,🪵,📸,WOO!,PG,REACTiONS,G,,,,FALSE,,woo.mp3,-
 wii-sports-bowling-awww.mp3,🪶,🪶,💖,Awwww.,G,REACTiONS,N,,,,FALSE,,wii-sports-bowling-awww.mp3,-
@@ -623,7 +625,7 @@ turk-not-gonna-happen.mp3,😭,😭,🍒,NOT! GONNA HAPPEN!,PG,8-BALL ANSWERS,B,
 oh-no-oh-no.mp3,😮,😮,🌀,Oh No Oh No,PG,REACTiONS,B,,,,FALSE,oh no,oh-no-oh-no.mp3,-
 i-believe-i-can-oof.mp3,🪽,😮‍💨,😮‍💨,I Believe I Can …,G,SONGS + MUSiC,N,,,,FALSE,"oof, I Believe, believe, i, can, r kelly",i-believe-i-can-oof.mp3,-
 audience-impressed-ooooooh.mp3,😯,😯,💀,OOH AHH,G,REACTiONS,G,,X,,FALSE,,audience-impressed-ooooooh.mp3,-
-shocked-crowd-gasp-audience.mp3,😱,😱,🧤,Gasp!,G,REACTiONS,N,,,,FALSE,,shocked-crowd-gasp-audience.mp3,-
+woman-scream-2.mp3,👸🏻,😱,👸🏽,AAAAAAA!,PG,SFX,B,,,,FALSE,,woman-scream-2.mp3,-
 oh-my-god.mp3,🌞,😲,😱,Oh My God!,PG,REACTiONS,N,,,,FALSE,,oh-my-god.mp3,-
 how-dare-you.mp3,😳,😳,😠,How Dare You?,G,MEMES + QUOTES,N,,,,FALSE,"how, dare, you",how-dare-you.mp3,-
 cuphead-knock-out.mp3,😵,😵,🥐,KNOCK OUT!,PG,MEMES + QUOTES,G,,,,FALSE,,cuphead-knock-out.mp3,-
@@ -662,17 +664,17 @@ no-way-i-cant-believe-this.mp3,🚧,🚧,🙅🏻,Can’t Believe This!,G,REACTi
 alert-meltdown.mp3,🚨,🚨,⚠️,Alert! Meltdown!,G,SFX,N,,,,FALSE,"Alert, melt down, emergency, nuclear",alert-meltdown.mp3,-
 fact-or-fiction-1.mp3,🚩,🚩,🚨,It’s FALSE!,PG,REACTiONS,B,,,,FALSE,,fact-or-fiction-1.mp3,-
 you-need-to-leave.mp3,🚪,🚪,🏃🏽‍♂️,You Need To Leave!,PG,MEMES + QUOTES,B,,,,FALSE,,you-need-to-leave.mp3,-
-wrong-answer-buzzer-incorrect.mp3,🚫,🚫,☹️,Wrong!,PG,SFX,B,,,,FALSE,,wrong-answer-buzzer-incorrect.mp3,-
+fail-wrong.mp3,❌,🚫,🙅🏻‍♀️,Wrongo!,G,SFX,B,,,,FALSE,"buzzer, wrong, incorrect, bzzz",fail-wrong.mp3,-
 wow-this-is-garbage.mp3,🎊,🚮,🗑,Wow…,PG,REACTiONS,B,,X,,FALSE, This Is Garbage,wow-this-is-garbage.mp3,-
 no-way-sonic.mp3,🤦🏻‍♀️,🚯,🤦🏻‍♀️,No Way,G,REACTiONS,B,N,,,FALSE,,no-way-sonic.mp3,-
 what-what-what.mp3,😵,🚸,💿,WUT WAT WHAT,G,REACTiONS,N,,,,FALSE,,what-what-what.mp3,-
+disgusting-british-lady.mp3,🤢,🚽,🤮,DISGUSTING!,PG,MEMES + QUOTES,B,,,,FALSE,,disgusting-british-lady.mp3,-
 waa-mario.mp3,🚾,🚾,😵‍💫,Waaaa,G,SFX,N,,,,FALSE,,waa-mario.mp3,-
 shes-an-immigrant.mp3,🛂,🛂,👩🏾‍🦰,She’s An Immigrant,PG,MEMES + QUOTES,N,,,,FALSE,,shes-an-immigrant.mp3,-
 no-bacon.mp3,🪼,🛋,😈,#NOT GONNA HAPPEN,PG,8-BALL ANSWERS,B,N,,,FALSE,,no-bacon.mp3,X
 take-your-nap-later-old-man.mp3,👨🏻‍⚖️,🛌🏾,👺,NAP LATER,PG,MEMES + QUOTES,B,,,,FALSE,,take-your-nap-later-old-man.mp3,-
 ring-doorbell.mp3,🛎,🛎,🚪,Ring Ring!,G,SFX,G,,,,FALSE,,ring-doorbell.mp3,-
 stop-scrolling.mp3,🛑,🛑,📱,Stop Scrolling,PG,MEMES + QUOTES,B,,,,FALSE,,stop-scrolling.mp3,-
-oh-yeah-for-sure.mp3,💎,🛒,💎,O YAH 4 SURE,PG,8-BALL ANSWERS,G,Y,,,FALSE,,oh-yeah-for-sure.mp3,X
 still-a-piece-of-garbage.mp3,🗑️,🛒,🚛,THX 4 CHKN IN,PG,MEMES + QUOTES,B,,,,FALSE,,still-a-piece-of-garbage.mp3,-
 whoa-studio-audience.mp3,🗿,🛜,😬,WHOAAA,G,REACTiONS,G,,,,FALSE,,whoa-studio-audience.mp3,-
 not-likely.mp3,🛞,🛞,👨🏻‍🎨,Not Likely!,PG,REACTiONS,B,N,,,FALSE,,not-likely.mp3,-
@@ -695,5 +697,3 @@ oh-my.mp3,🙀,🆕,🙈,Oh My!,PG,REACTiONS,N,,,,FALSE,,oh-my.mp3,-
 yeah-i-like-it.mp3,🆗,🆗,🌊,I LIKE IT!,G,REACTiONS,G,,X,X,FALSE,,yeah-i-like-it.mp3,X
 emergency-meeting.mp3,🆘,🆘,⚠️,Emergency Meeting!,PG,SFX,N,,,,FALSE,"emergency, meeting, among us, among, us",emergency-meeting.mp3,-
 level-up.mp3,🆙,🆙,⬆️,Level Up!,G,SFX,G,,,,FALSE,"pokemon, level, up",level-up.mp3,-
-mission-failed.mp3,‼️,📓,🫡,Mission Failed!,PG,MEMES + QUOTES,B,,,,FALSE,,mission-failed.mp3,-
-shock-surprise.mp3,⚠️,‼️,❗,!!!!!!!!,G,SFX,N,,,,FALSE,,shock-surprise.mp3,-
